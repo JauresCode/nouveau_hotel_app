@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732314651760",
+    "project_id": "hotel-app-2327d",
+    "storage_bucket": "hotel-app-2327d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732314651760:android:307fe7c515489ff1d3f8b5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_hotel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqCbyOundRbAgMCD5OZ3ZXr6--x-54Li4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
